@@ -14,16 +14,17 @@ Kotrusz Balázs (Töri)  Berényi Botond (Angol)  Jerits András (Magyar) 
 # Technikai terv:
 Python, RenPy: egyszerű lineáris kis mini játékokból álló játékhoz
 Modulok:
-•	Main:
-•	Történelem teszt
-•	Angol teszt
-•	Magyar teszt
-•	Matek teszt
-•	Digitális kultúra teszt
-•	Győzelem/vége
-•	Pontozás
-•	Vége
-•	Főmenü
+  •	Főmenü
+  •	Main:
+    •	Történelem teszt
+    •	Angol teszt
+    •	Magyar teszt
+    •	Matek teszt
+    •	Digitális kultúra teszt
+  •	Győzelem/vége
+    •	Pontozás
+    •	Vége
+
 Időzítő: 15 perc és kezdődik az óra
 Feladatok egymás után következnek és az egyik megoldása után rögtön kezdődik a következő
 minden teszthez készülni fog saját funkció/jelenet amit majd a main fog sorban meghívni
