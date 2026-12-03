@@ -7,9 +7,9 @@ A játékos a Varju Benedek célja hogy le kövesse hogy merre került el a sapk
 2.	Angol teszt: össze kell kötni egy listából random kiválasztott angol szavakat a hozzájuk illő képekkel 
 3.	Magyar teszt: 5 random műcímet hozzá kell párosítani a költőjükhöz
 4.	Matek teszt: szimpla matek feladatok
-5.	Digitális kultúra teszt: Bait feladat  szuper egyszerű feladat
+5.	Digitális kultúra teszt: Bait feladat --> szuper egyszerű feladat
 végül: Benedek megszervi sapkáját és a játék alatt megszerzett pontok alapján kap egy érettségi eredményt
-Kotrusz Balázs (Töri)  Berényi Botond (Angol)  Jerits András (Magyar)  Nyirő Zsombor (Matek)  Horváth Zsombor (Digitális Kultúra)  Első pad (Sapka)
+Kotrusz Balázs (Töri) --> Berényi Botond (Angol) --> Jerits András (Magyar) --> Nyirő Zsombor (Matek) --> Horváth Zsombor (Digitális Kultúra) --> Első pad (Sapka)
 
 # Technikai terv:
 Python, RenPy: egyszerű lineáris kis mini játékokból álló játékhoz
@@ -39,5 +39,5 @@ jánuár 19-ig befejezünk mindent.
 Zsombor: Fő program mérnök
 Kitti: Fő dizájn filozófus
 Balázs: Fő tesztelő és validátor doktori (PhD) mérnök
-sorrend: funkcionális részek || grafika  dialógusok  végső megvalósítás
+sorrend: funkcionális részek || grafika --> dialógusok --> végső megvalósítás
 december-január között várható a projekt teljeskörű megvalósítása.
